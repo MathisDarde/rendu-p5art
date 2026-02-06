@@ -1,34 +1,26 @@
-<!-- eric hubert -->
-
-<!DOCTYPE html>
+<!-- mathis dardé -->
+<!doctype html>
 <html lang="en">
   <head>
     <script src="../../lib/p5js/p5.min.js"></script>
+    <!-- Note : Pour l'export SVG, assurez-vous que init_trace.js gère le mode SVG ou utilisez p5.svg.js -->
     <script src="../../lib/v3ga/dessins_geometriques/init_trace.js"></script>
     <link rel="stylesheet" type="text/css" href="style.css" />
     <meta charset="utf-8" />
+    <title>Genuary Gallery - Mathis Dardé</title>
   </head>
   <body>
-    <main></main>
-    <div id="controls" style="text-align: center; margin-top: 10px;">
-      <select id="sketch-selector" style="font-size: 16px; padding: 5px;">
+    <div id="controls">
+      <select id="sketch-selector">
         <option value="-1">Original Fractal</option>
-        <!-- Options will be populated by sketch.js -->
       </select>
     </div>
-    <div
-      id="instructions"
-      style="
-        width: 520px;
-        margin: 10px auto 0 auto;
-        font-family: sans-serif;
-        font-size: 14px;
-        text-align: center;
-        color: #333;
-        background: #fff7;
-      "
-    >
-      [Space] Save SVG | [F] Save PNG
+
+    <main></main>
+
+    <div id="instructions">
+      <strong>[Espace]</strong> Sauvegarder SVG |
+      <strong>[F]</strong> Sauvegarder PNG
     </div>
     <script src="sketch.js"></script>
   </body>
